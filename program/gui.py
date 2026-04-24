@@ -15,6 +15,7 @@ class GuidanceSystemApp:
         self.root.title("Инженерный стенд: Контур пропорционального наведения")
         self.root.geometry("1100x800")
 
+
         self.config = {
             't_x': 5000.0, 't_y': 2000.0, 't_v': 200.0, 't_psi': 170.0,
             'm_v': 600.0, 'm_psi': 45.0
